@@ -1,6 +1,6 @@
 {
-  "version": 2550,
+  "version": 2551,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2550/qfam-v2550.apk",
-  "notes": "Removed the Gap-Up Monitor page and the Gap Up & Continuation and Day 2 Continuation strategies. Open positions from them still sell by the same rules and stay visible until closed, and trade history is kept. Other strategies are unchanged."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2551/qfam-v2551.apk",
+  "notes": "Removed the breakout watch pool and the Breakout Pullback strategy. Open positions from it still sell by the same rules and trade history is kept. Fixed sell checks: every open position in every strategy is now watched and checked, including switched-off and removed strategies (they only stop buying)."
 }
