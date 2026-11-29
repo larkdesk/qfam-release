@@ -1,6 +1,6 @@
 {
-  "version": 2553,
+  "version": 2554,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2553/qfam-v2553.apk",
-  "notes": "Positions in switched-off strategies now show in the widget, All Positions, daily profit and targets, and count in the totals while held. Strategy settings show the right profit rules, with a separate section for positions still held from removed strategies."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2554/qfam-v2554.apk",
+  "notes": "Fixed: nothing is sold automatically, or bought after hours, while the US market has no session (Monday just after midnight in Europe, holidays, nights). Manual sells are unchanged. The day cards now show your phone's date."
 }
