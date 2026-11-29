@@ -1,6 +1,6 @@
 {
-  "version": 2551,
+  "version": 2552,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2551/qfam-v2551.apk",
-  "notes": "Removed the breakout watch pool and the Breakout Pullback strategy. Open positions from it still sell by the same rules and trade history is kept. Fixed sell checks: every open position in every strategy is now watched and checked, including switched-off and removed strategies (they only stop buying)."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2552/qfam-v2552.apk",
+  "notes": "Open Positions loads faster: the target line and your profit figures appear sooner, and the last values stay visible while new ones load. Fixes: removed strategies can no longer be bought into, switching views no longer shows another strategy's figures, the risk line no longer hangs on calculating, and restored positions get sell checks at once."
 }
