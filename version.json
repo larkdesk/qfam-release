@@ -1,6 +1,6 @@
 {
-  "version": 2545,
+  "version": 2546,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2545/qfam-v2545.apk",
-  "notes": "\ud83c\udccf Review cards now match the Open Positions cards. \u26a1 Faster card drawing and Review sorting. The \ud83d\udd50 time no longer overlaps the chips."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2546/qfam-v2546.apk",
+  "notes": "Long dated lists are now date categories that open one at a time: Open Positions, Recent Trades, Review (Pending, Expired, All Traded), Gap-Up Expired, Alpaca orders, notifications, rejection audit, finance log, Claude closed trades, snapshots, journal, backups, app log, signal alerts, news and Handpicked put-back. Headers show the date, count and result. Search or another sort shows the plain list."
 }
