@@ -1,6 +1,6 @@
 {
-  "version": 2548,
+  "version": 2549,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2548/qfam-v2548.apk",
-  "notes": "Position date headers now show where each group stands before you open it (Open Positions, floating window and widget): open profit or loss, the day's move, up and down, lock days to go, a bar toward the profit targets with money still to go, and the stocks from best to worst."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2549/qfam-v2549.apk",
+  "notes": "Position headers: fixed the day figure. A position bought in that session now counts only from its entry price, not the stock's whole move. It names the day (today or e.g. Fri), skips market holidays, and is hidden when it would only repeat the open profit."
 }
