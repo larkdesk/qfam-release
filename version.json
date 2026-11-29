@@ -1,6 +1,6 @@
 {
-  "version": 2546,
+  "version": 2547,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2546/qfam-v2546.apk",
-  "notes": "Long dated lists are now date categories that open one at a time: Open Positions, Recent Trades, Review (Pending, Expired, All Traded), Gap-Up Expired, Alpaca orders, notifications, rejection audit, finance log, Claude closed trades, snapshots, journal, backups, app log, signal alerts, news and Handpicked put-back. Headers show the date, count and result. Search or another sort shows the plain list."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2547/qfam-v2547.apk",
+  "notes": "Positions widget: positions are now grouped in date categories that open one at a time, like Open Positions. Each header shows the count and open profit or loss; tap to open or close."
 }
