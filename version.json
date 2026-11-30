@@ -1,6 +1,6 @@
 {
-  "version": 2560,
+  "version": 2561,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2560/qfam-v2560.apk",
-  "notes": "Closing orders list is easier to scan: a summary of what will happen, orders grouped by strategy with one line per stock, skipped ones first with the reason, Buy/Sell switch at the bottom."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2561/qfam-v2561.apk",
+  "notes": "Profit targets sell: restored positions sell at their target again, and Alpaca target orders go out even when Alpaca's quote reads below the target (never filled under it)."
 }
