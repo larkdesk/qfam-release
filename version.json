@@ -1,6 +1,6 @@
 {
-  "version": 2554,
+  "version": 2555,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2554/qfam-v2554.apk",
-  "notes": "Fixed: nothing is sold automatically, or bought after hours, while the US market has no session (Monday just after midnight in Europe, holidays, nights). Manual sells are unchanged. The day cards now show your phone's date."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2555/qfam-v2555.apk",
+  "notes": "Alpaca now sells first: a position held at Alpaca stays open until Alpaca fills the sell, then closes at Alpaca's price. A profit target sells only if Alpaca can pay it; stops and time exits sell at the bid. Cards and the widget show a sell in progress. Partial profit taking, At-close and Auto Rule sells, and manual sells work as before."
 }
