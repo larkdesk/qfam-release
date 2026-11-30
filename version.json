@@ -1,6 +1,6 @@
 {
-  "version": 2563,
+  "version": 2564,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2563/qfam-v2563.apk",
-  "notes": "Closing orders: after changing your filters, check today's queued buys with the updated ones and remove those that don't match."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2564/qfam-v2564.apk",
+  "notes": "New month-dot filter: near month low and up today, checked with the live price at buy time. Queued buys can be re-checked after you change a preset again."
 }
