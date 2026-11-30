@@ -1,6 +1,6 @@
 {
-  "version": 2558,
+  "version": 2559,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2558/qfam-v2558.apk",
-  "notes": "One stock per strategy per Alpaca account: the Buy picker and Auto Rules grey out strategies that would share an account and show how to fix it; app-only buys are never sent to Alpaca later; selling one strategy leaves another's buy untouched. Auto Rules can pick several strategies and ask whether to apply changes to queued orders."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2559/qfam-v2559.apk",
+  "notes": "Auto Rules: one rule card holds all its strategies; rules that differ only in strategy are merged (including copies you already have). Each strategy still plans, asks and queues on its own."
 }
