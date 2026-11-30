@@ -1,6 +1,6 @@
 {
-  "version": 2557,
+  "version": 2558,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2557/qfam-v2557.apk",
-  "notes": "New: overnight profit taking, per strategy and off by default. For positions held at Alpaca, between 21:00 and 04:00 New York the app shows Alpaca's overnight price on the card and sells at your profit target only if that price reaches it. Needs the Position Exit Monitor on. No overnight buys or stops. Try it on a paper account first."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2558/qfam-v2558.apk",
+  "notes": "One stock per strategy per Alpaca account: the Buy picker and Auto Rules grey out strategies that would share an account and show how to fix it; app-only buys are never sent to Alpaca later; selling one strategy leaves another's buy untouched. Auto Rules can pick several strategies and ask whether to apply changes to queued orders."
 }
