@@ -1,6 +1,6 @@
 {
-  "version": 2559,
+  "version": 2560,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2559/qfam-v2559.apk",
-  "notes": "Auto Rules: one rule card holds all its strategies; rules that differ only in strategy are merged (including copies you already have). Each strategy still plans, asks and queues on its own."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2560/qfam-v2560.apk",
+  "notes": "Closing orders list is easier to scan: a summary of what will happen, orders grouped by strategy with one line per stock, skipped ones first with the reason, Buy/Sell switch at the bottom."
 }
