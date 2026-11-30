@@ -1,6 +1,6 @@
 {
-  "version": 2562,
+  "version": 2563,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2562/qfam-v2562.apk",
-  "notes": "New Review filter for the month chart dots: only near the month's low (green), only near its high (red), or hide stocks at their month high."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2563/qfam-v2563.apk",
+  "notes": "Closing orders: after changing your filters, check today's queued buys with the updated ones and remove those that don't match."
 }
