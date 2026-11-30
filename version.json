@@ -1,6 +1,6 @@
 {
-  "version": 2564,
+  "version": 2565,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2564/qfam-v2564.apk",
-  "notes": "New month-dot filter: near month low and up today, checked with the live price at buy time. Queued buys can be re-checked after you change a preset again."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2565/qfam-v2565.apk",
+  "notes": "Closing orders are easier to read: counted by stock with will buy / skipping / can't check, the reason for each, and stocks queued more than once called out."
 }
