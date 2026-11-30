@@ -1,6 +1,6 @@
 {
-  "version": 2555,
+  "version": 2557,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2555/qfam-v2555.apk",
-  "notes": "Alpaca now sells first: a position held at Alpaca stays open until Alpaca fills the sell, then closes at Alpaca's price. A profit target sells only if Alpaca can pay it; stops and time exits sell at the bid. Cards and the widget show a sell in progress. Partial profit taking, At-close and Auto Rule sells, and manual sells work as before."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2557/qfam-v2557.apk",
+  "notes": "New: overnight profit taking, per strategy and off by default. For positions held at Alpaca, between 21:00 and 04:00 New York the app shows Alpaca's overnight price on the card and sells at your profit target only if that price reaches it. Needs the Position Exit Monitor on. No overnight buys or stops. Try it on a paper account first."
 }
