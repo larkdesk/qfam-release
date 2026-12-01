@@ -1,6 +1,6 @@
 {
-  "version": 2569,
+  "version": 2570,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2569/qfam-v2569.apk",
-  "notes": "Closing orders: the check before buying or selling no longer times out in the background, unchecked stocks are retried for longer without holding up the others, and skipped orders show the real reason."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2570/qfam-v2570.apk",
+  "notes": "Closing orders: a Check now button, and before the market opens stocks show as waiting for the open instead of can't check."
 }
