@@ -1,6 +1,6 @@
 {
-  "version": 2574,
+  "version": 2575,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2574/qfam-v2574.apk",
-  "notes": "Profit targets are now also checked pre-market (trading days only) for strategies with Overnight profit taking or Allow pre-market on."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2575/qfam-v2575.apk",
+  "notes": "Faster profit taking: every crawl and price refresh now checks your held stocks at once, also while a long crawl is still working through its list."
 }
