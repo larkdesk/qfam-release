@@ -1,6 +1,6 @@
 {
-  "version": 2568,
+  "version": 2569,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2568/qfam-v2568.apk",
-  "notes": "The VPN no longer comes back on after a stock update finishes: a late progress message could start the update service again."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2569/qfam-v2569.apk",
+  "notes": "Closing orders: the check before buying or selling no longer times out in the background, unchecked stocks are retried for longer without holding up the others, and skipped orders show the real reason."
 }
