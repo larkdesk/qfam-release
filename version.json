@@ -1,6 +1,6 @@
 {
-  "version": 2576,
+  "version": 2577,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2576/qfam-v2576.apk",
-  "notes": "Sells at your target now wait on Alpaca for a buyer (15 min) instead of cancelling every 90 s. Clearer card and Order Log; outdated 'not bought' warning removed."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2577/qfam-v2577.apk",
+  "notes": "Fixed: a stock sold in parts showed the same sell twice and counted it twice. Several orders of a stock are now grouped with a clear summary. Smoother Recent Trades scrolling."
 }
