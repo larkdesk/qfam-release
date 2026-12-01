@@ -1,6 +1,6 @@
 {
-  "version": 2567,
+  "version": 2568,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2567/qfam-v2567.apk",
-  "notes": "VPN: home Wi-Fi devices stay reachable, Disconnect stays off until the next window, and a stuck or other app's VPN can be replaced or turned off from the VPN screen. Card charts show the month's red high and green low dot."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2568/qfam-v2568.apk",
+  "notes": "The VPN no longer comes back on after a stock update finishes: a late progress message could start the update service again."
 }
