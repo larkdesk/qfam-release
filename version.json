@@ -1,6 +1,6 @@
 {
-  "version": 2575,
+  "version": 2576,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2575/qfam-v2575.apk",
-  "notes": "Faster profit taking: every crawl and price refresh now checks your held stocks at once, also while a long crawl is still working through its list."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2576/qfam-v2576.apk",
+  "notes": "Sells at your target now wait on Alpaca for a buyer (15 min) instead of cancelling every 90 s. Clearer card and Order Log; outdated 'not bought' warning removed."
 }
