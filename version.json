@@ -1,6 +1,6 @@
 {
-  "version": 2566,
+  "version": 2567,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2566/qfam-v2566.apk",
-  "notes": "Two strategies buying the same stock on different Alpaca accounts no longer block each other. Liquidate cancels only that account's own pending sell."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2567/qfam-v2567.apk",
+  "notes": "VPN: home Wi-Fi devices stay reachable, Disconnect stays off until the next window, and a stuck or other app's VPN can be replaced or turned off from the VPN screen. Card charts show the month's red high and green low dot."
 }
