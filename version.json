@@ -1,6 +1,6 @@
 {
-  "version": 2572,
+  "version": 2573,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2572/qfam-v2572.apk",
-  "notes": "Two strategies holding the same stock on one Alpaca account: selling, partly selling, closing or placing a target for one no longer cancels the other's order or sells the other's shares."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2573/qfam-v2573.apk",
+  "notes": "Faster sells at the open: Alpaca stocks are checked first, every 10 s in the first 15 minutes; orders go out quicker; unfilled profit sells are retried sooner."
 }
