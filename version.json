@@ -1,6 +1,6 @@
 {
-  "version": 2571,
+  "version": 2572,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2571/qfam-v2571.apk",
-  "notes": "Checkpoint. Closing orders: Check sits next to Buy and Sell and the screen is easier to read. An order you remove, skip or move just before its time is no longer sent. The closing service keeps running through the whole run, one order's error no longer stops the rest, and the queue is protected if it can't be read."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2572/qfam-v2572.apk",
+  "notes": "Two strategies holding the same stock on one Alpaca account: selling, partly selling, closing or placing a target for one no longer cancels the other's order or sells the other's shares."
 }
