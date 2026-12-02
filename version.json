@@ -1,6 +1,6 @@
 {
-  "version": 2579,
+  "version": 2580,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2579/qfam-v2579.apk",
-  "notes": "Before-close check fixes: skipped or removed stocks stay out, orders are only for that day's close, the notification button only ticks ask-first rules, queued orders keep their snapshots, clearer buttons and messages."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2580/qfam-v2580.apk",
+  "notes": "Fixes a crash when an automatic backup was skipped or finished at once (could happen at night when the charger connects)."
 }
