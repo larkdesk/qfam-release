@@ -1,6 +1,6 @@
 {
-  "version": 2580,
+  "version": 2581,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2580/qfam-v2580.apk",
-  "notes": "Fixes a crash when an automatic backup was skipped or finished at once (could happen at night when the charger connects)."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2581/qfam-v2581.apk",
+  "notes": "QFam VPN disconnects about 30 seconds after the stock update is done, also inside the schedule window (switch in the VPN screen, on by default; a VPN you connected by hand stays on). Open Positions should load faster at start-up: outdated refresh passes are skipped and the Review lists redraw less often."
 }
