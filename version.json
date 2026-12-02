@@ -1,6 +1,6 @@
 {
-  "version": 2584,
+  "version": 2585,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2584/qfam-v2584.apk",
-  "notes": "Sold stocks no longer keep a queued sell. A stock sold at a profit that is still on a rule's snapshot list is queued to buy again at today's close (ask-first rules ask you)."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2585/qfam-v2585.apk",
+  "notes": "Rule buys now keep to the strategy's position limit and the Alpaca account's room. New: Liquidate (\u2716) \u2192 Remove app-only positions."
 }
