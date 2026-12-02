@@ -1,6 +1,6 @@
 {
-  "version": 2582,
+  "version": 2583,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2582/qfam-v2582.apk",
-  "notes": "Overnight profit taking: targets are now checked about every minute overnight (strategies with the switch on, Position Exit Monitor on). Stocks Alpaca marks halted or not tradable overnight are not sent, and you are told. No orders rest at Alpaca. Also fixed: the exit monitor could keep the phone awake or miss being switched off."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2583/qfam-v2583.apk",
+  "notes": "Position Exit Monitor: a new scheduled check no longer cuts off one that is still working, so longer daytime checks now finish. A run that is only waiting, or looks stuck, is still replaced."
 }
