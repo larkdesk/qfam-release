@@ -1,6 +1,6 @@
 {
-  "version": 2583,
+  "version": 2584,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2583/qfam-v2583.apk",
-  "notes": "Position Exit Monitor: a new scheduled check no longer cuts off one that is still working, so longer daytime checks now finish. A run that is only waiting, or looks stuck, is still replaced."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2584/qfam-v2584.apk",
+  "notes": "Sold stocks no longer keep a queued sell. A stock sold at a profit that is still on a rule's snapshot list is queued to buy again at today's close (ask-first rules ask you)."
 }
