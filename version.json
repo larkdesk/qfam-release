@@ -1,6 +1,6 @@
 {
-  "version": 2585,
+  "version": 2586,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2585/qfam-v2585.apk",
-  "notes": "Rule buys now keep to the strategy's position limit and the Alpaca account's room. New: Liquidate (\u2716) \u2192 Remove app-only positions."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2586/qfam-v2586.apk",
+  "notes": "Alpaca counts on cards and widget now match what the strategy's own account holds. Stale fills show 'Not held on Alpaca' and can be cleaned up."
 }
