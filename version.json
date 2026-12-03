@@ -1,6 +1,6 @@
 {
-  "version": 2586,
+  "version": 2587,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2586/qfam-v2586.apk",
-  "notes": "Alpaca counts on cards and widget now match what the strategy's own account holds. Stale fills show 'Not held on Alpaca' and can be cleaned up."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2587/qfam-v2587.apk",
+  "notes": "Plugging in again no longer restarts a finished stock update or reconnects the VPN. Claude's trades: stopped-out trades now show as closed, stops show on open positions, and the totals add up."
 }
