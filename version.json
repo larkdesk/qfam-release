@@ -1,6 +1,6 @@
 {
-  "version": 2587,
+  "version": 2589,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2587/qfam-v2587.apk",
-  "notes": "Plugging in again no longer restarts a finished stock update or reconnects the VPN. Claude's trades: stopped-out trades now show as closed, stops show on open positions, and the totals add up."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2589/qfam-v2589.apk",
+  "notes": "\ud83c\udfaf New filter: Target within reach. In the Review filter, under Quick, pick 2%+, 2.5%+ (suggested) or 4%+ to keep only stocks that move that much on a normal day. Works in widget presets, snapshots and automation rules once saved into a preset. Off until you switch it on."
 }
