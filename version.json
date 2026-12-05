@@ -1,6 +1,6 @@
 {
-  "version": 2589,
+  "version": 2590,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2589/qfam-v2589.apk",
-  "notes": "\ud83c\udfaf New filter: Target within reach. In the Review filter, under Quick, pick 2%+, 2.5%+ (suggested) or 4%+ to keep only stocks that move that much on a normal day. Works in widget presets, snapshots and automation rules once saved into a preset. Off until you switch it on."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2590/qfam-v2590.apk",
+  "notes": "\u2705 Position date headers now keep the stocks already sold from that period until the last one is sold: total sold, the whole group's result, and each sale (closed header: names and percent; open header: entry, exit, percent, money, day). Open Positions, floating window, widget and the Alpaca portfolio's strategy headers."
 }
