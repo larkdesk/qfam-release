@@ -1,6 +1,6 @@
 {
-  "version": 2590,
+  "version": 2591,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2590/qfam-v2590.apk",
-  "notes": "\u2705 Position date headers now keep the stocks already sold from that period until the last one is sold: total sold, the whole group's result, and each sale (closed header: names and percent; open header: entry, exit, percent, money, day). Open Positions, floating window, widget and the Alpaca portfolio's strategy headers."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2591/qfam-v2591.apk",
+  "notes": "Widget Alpaca status no longer stays 'unknown' when the Alpaca panel says operational; both now share one status"
 }
