@@ -1,6 +1,6 @@
 {
-  "version": 2591,
+  "version": 2592,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2591/qfam-v2591.apk",
-  "notes": "Widget Alpaca status no longer stays 'unknown' when the Alpaca panel says operational; both now share one status"
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2592/qfam-v2592.apk",
+  "notes": "Faster switching: strategy switch paints the last list at once, no Review reload, no write-lock wait; widget taps and picker respond instantly; Alpaca/Settings/Notification Center/tabs snappier"
 }
