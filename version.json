@@ -1,6 +1,6 @@
 {
-  "version": 2593,
+  "version": 2594,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2593/qfam-v2593.apk",
-  "notes": "Even faster: Alpaca portfolio opens and switches accounts instantly (last frame, dimmed until live), widget taps and pushes no longer wait on the network, other strategies warmed in idle time, many screens off the main thread"
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2594/qfam-v2594.apk",
+  "notes": "\ud83e\uddea Strategy Lab (\u22ee menu \u2192 Strategy Lab, or the link at the end of Close automation): Target lab, Rule scoreboard, Calibrated chance, Earnings blackout, Market-weak gate, Loser control, Equal-risk sizing, Daily loss breaker. Everything that changes buying is OFF until you switch it on and confirm; skips are shown in the rule result and the Lab Activity log."
 }
