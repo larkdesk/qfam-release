@@ -1,6 +1,6 @@
 {
-  "version": 2602,
+  "version": 2603,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2602/qfam-v2602.apk",
-  "notes": "\u26a1 Live matching: the crawler now refreshes stocks near your Review filters and presets first and updates your lists, preset counts, widget and alerts as stocks start or stop matching (new matches wait behind a pill, nothing jumps). Chip \u26a1 Live in the Review panel; switch in Settings > crawl. Low priority, yields to the UI, off = no work."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2603/qfam-v2603.apk",
+  "notes": "Live matching sheet fixed: no more misleading 'no filter' before the first check \u2014 shows Ready / when the crawler last checked / which filter and presets are watched; engine starts sooner and also with stock crawls."
 }
