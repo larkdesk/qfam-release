@@ -1,6 +1,6 @@
 {
-  "version": 2601,
+  "version": 2602,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2601/qfam-v2601.apk",
-  "notes": "Fix: Review panel stuck on '0 pending' with dead tabs until restart. Cause: a strategy switch during startup cancelled the Review load and the tabs were only wired after a load painted. Now fixed, plus a self-healing watchdog (reloads a stuck panel by itself; shows a Retry card if it can't)."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2602/qfam-v2602.apk",
+  "notes": "\u26a1 Live matching: the crawler now refreshes stocks near your Review filters and presets first and updates your lists, preset counts, widget and alerts as stocks start or stop matching (new matches wait behind a pill, nothing jumps). Chip \u26a1 Live in the Review panel; switch in Settings > crawl. Low priority, yields to the UI, off = no work."
 }
