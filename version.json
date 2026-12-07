@@ -1,6 +1,6 @@
 {
-  "version": 2595,
+  "version": 2596,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2595/qfam-v2595.apk",
-  "notes": "\ud83e\udd99 Alpaca mirror (Settings > Alpaca Accounts > Make a strategy mirror this account): make a strategy follow an Alpaca account \u2014 positions, cash, history. Preview first, nothing is deleted (old ledger kept safe), history rows are labelled, differences are shown not applied, and Stop mirroring restores your old ledger or keeps what is there. Try with a paper account first."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2596/qfam-v2596.apk",
+  "notes": "Mirrored strategy now shows the same Net / Total Return / Avg per day / Today as its Alpaca account (measured from the account's own starting point). Mirror sheet explains how numbers are measured."
 }
