@@ -1,6 +1,6 @@
 {
-  "version": 2596,
+  "version": 2597,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2596/qfam-v2596.apk",
-  "notes": "Mirrored strategy now shows the same Net / Total Return / Avg per day / Today as its Alpaca account (measured from the account's own starting point). Mirror sheet explains how numbers are measured."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2597/qfam-v2597.apk",
+  "notes": "Mirrored strategy: Portfolio Summary 'Last Session's Stats' now uses one price source and adds up (Realized + Unrealized change + Other = Today from Alpaca); tap a row for a plain explanation; widget and panel agree."
 }
