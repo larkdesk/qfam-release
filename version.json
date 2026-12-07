@@ -1,6 +1,6 @@
 {
-  "version": 2598,
+  "version": 2599,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2598/qfam-v2598.apk",
-  "notes": "Mirrored strategy: day block now one period (since last close): Sold since close + Positions moved = Today from Alpaca; last session shown separately. Fix: adding shares to a mirrored position can no longer bypass the Alpaca-only rule. Automation rules audited."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2599/qfam-v2599.apk",
+  "notes": "Mirror finalized: both widget blocks use the same Alpaca read and match (total, net, today, unrealized, if-all-hit); unrealized % is on cost; clearer wording and a 'How it's measured' explainer; cleanup."
 }
