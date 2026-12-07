@@ -1,6 +1,6 @@
 {
-  "version": 2604,
+  "version": 2605,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2604/qfam-v2604.apk",
-  "notes": "Fix: day figures now say what they cover. Pre-market shows 'since Fri close' and is measured from Friday's close (was Thursday's, mixed with Friday). Holidays and clock-change weeks handled; widget headers, TODAY, Portfolio Summary, panel and floating window consistent."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2605/qfam-v2605.apk",
+  "notes": "Best stock first when money is short: each preset's queued stocks are now bought steadiest and most beaten-down first, so the best one gets the funds. Works for what is already queued today. The result notification shows the order."
 }
