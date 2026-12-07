@@ -1,6 +1,6 @@
 {
-  "version": 2599,
+  "version": 2600,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2599/qfam-v2599.apk",
-  "notes": "Mirror finalized: both widget blocks use the same Alpaca read and match (total, net, today, unrealized, if-all-hit); unrealized % is on cost; clearer wording and a 'How it's measured' explainer; cleanup."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2600/qfam-v2600.apk",
+  "notes": "Mirror: Portfolio Summary, trading panel and floating window now use the same newest Alpaca read as the widget, so numbers match to the cent."
 }
