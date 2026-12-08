@@ -1,6 +1,6 @@
 {
-  "version": 2610,
+  "version": 2613,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2610/qfam-v2610.apk",
-  "notes": "\ud83e\udd99 Portfolio: less crowded and friendlier scrolling \u2014 the summary, journey and actions fold to one line when you scroll a list (tap the line or scroll to the top to bring them back); the Positions/Orders tabs and the group/filter row now sit at the bottom in thumb reach; the lists get the freed height."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2613/qfam-v2613.apk",
+  "notes": "Journey card no longer shows another account's numbers when you switch tabs (Sweet Spot had Review Paper's card). The Portfolio screen now builds the journey for whichever account is selected, not only the ones the widget shows."
 }
