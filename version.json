@@ -1,6 +1,6 @@
 {
-  "version": 2609,
+  "version": 2610,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2609/qfam-v2609.apk",
-  "notes": "\ud83e\udd99 Alpaca Portfolio and Live: positions now fold under date headers (open profit, up/down, stocks) like Open Positions, plus a folding \ud83e\udded Journey card. Journey picture: no duplicate title, legend colours match the bar, clearer 'vs 5 sessions ago' / 'last 5 days' labels."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2610/qfam-v2610.apk",
+  "notes": "\ud83e\udd99 Portfolio: less crowded and friendlier scrolling \u2014 the summary, journey and actions fold to one line when you scroll a list (tap the line or scroll to the top to bring them back); the Positions/Orders tabs and the group/filter row now sit at the bottom in thumb reach; the lists get the freed height."
 }
