@@ -1,6 +1,6 @@
 {
-  "version": 2606,
+  "version": 2607,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2606/qfam-v2606.apk",
-  "notes": "Queue list now shows the order stocks will be bought in (#1, #2 \u2026) with a Bought best first note, matching what the buy does when funds are short."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2607/qfam-v2607.apk",
+  "notes": "\ud83e\udded Journey card on the widget, the account sheet and Claude's page: Avg/day and result paths over recent sessions, and what pushed the last 5 sessions (targets hit, older positions recovering, new buys, sales at a loss)."
 }
