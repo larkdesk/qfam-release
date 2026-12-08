@@ -1,6 +1,6 @@
 {
-  "version": 2607,
+  "version": 2608,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2607/qfam-v2607.apk",
-  "notes": "\ud83e\udded Journey card on the widget, the account sheet and Claude's page: Avg/day and result paths over recent sessions, and what pushed the last 5 sessions (targets hit, older positions recovering, new buys, sales at a loss)."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2608/qfam-v2608.apk",
+  "notes": "\ud83d\uddc2 Widget: tap an account block's header to fold it to one line, tap the \ud83e\udded bar to fold the journey (remembered; the mirrored Alpaca block starts folded). \ud83e\udded Trade history: foldable running-total card with daily bars, win rate and hold time, and a 'so far' total on every date header."
 }
