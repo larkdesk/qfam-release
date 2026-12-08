@@ -1,6 +1,6 @@
 {
-  "version": 2613,
+  "version": 2614,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2613/qfam-v2613.apk",
-  "notes": "Journey card no longer shows another account's numbers when you switch tabs (Sweet Spot had Review Paper's card). The Portfolio screen now builds the journey for whichever account is selected, not only the ones the widget shows."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2614/qfam-v2614.apk",
+  "notes": "A rule that acts in several strategies (e.g. 10K Review + Sweet Spot) now buys each stock into all of them together at the close, instead of one strategy's whole list and then the next. Each strategy still keeps its own position limit and funds checks."
 }
