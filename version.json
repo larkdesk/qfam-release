@@ -1,6 +1,6 @@
 {
-  "version": 2620,
+  "version": 2621,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2620/qfam-v2620.apk",
-  "notes": "Journey card is clearer: Avg/day and Result are labelled AT CLOSE (they use finished days and update after the market closes); What pushed it is labelled LIVE (current prices). Same on the widget, Portfolio and account sheet."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2621/qfam-v2621.apk",
+  "notes": "Journey card shows the whole story: ALL TIME closed profit + open positions = what the strategy made in all, under the 5-session bar. Same on the widget, Portfolio, account sheet and Claude's page."
 }
