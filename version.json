@@ -1,6 +1,6 @@
 {
-  "version": 2621,
+  "version": 2622,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2621/qfam-v2621.apk",
-  "notes": "Journey card shows the whole story: ALL TIME closed profit + open positions = what the strategy made in all, under the 5-session bar. Same on the widget, Portfolio, account sheet and Claude's page."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2622/qfam-v2622.apk",
+  "notes": "Journey card: the ALL TIME section is cleaner. A header shows how many trading days it covers and what was made in all; one row below shows closed profit and open positions. Same look on the widget, Portfolio, account sheet and Claude's page."
 }
