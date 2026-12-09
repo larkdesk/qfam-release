@@ -1,6 +1,6 @@
 {
-  "version": 2619,
+  "version": 2620,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2619/qfam-v2619.apk",
-  "notes": "Faster Review panel load: the All Traded stage no longer reads every old closed trade (it took ~9 s on a big history). Background snapshot-saving and same-shares catch-up now stay out of the way of a loading screen."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2620/qfam-v2620.apk",
+  "notes": "Journey card is clearer: Avg/day and Result are labelled AT CLOSE (they use finished days and update after the market closes); What pushed it is labelled LIVE (current prices). Same on the widget, Portfolio and account sheet."
 }
