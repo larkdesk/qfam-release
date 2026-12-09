@@ -1,6 +1,6 @@
 {
-  "version": 2623,
+  "version": 2625,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2623/qfam-v2623.apk",
-  "notes": "Journey card: the ALL TIME part now reads as a simple sum, left to right: CLOSED + OPEN NOW = ALL TIME, in the same style as the figures at the top of the card."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2625/qfam-v2625.apk",
+  "notes": "Bug fixes and improvements (v2625)"
 }
