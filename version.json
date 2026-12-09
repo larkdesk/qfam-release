@@ -1,6 +1,6 @@
 {
-  "version": 2614,
+  "version": 2615,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2614/qfam-v2614.apk",
-  "notes": "A rule that acts in several strategies (e.g. 10K Review + Sweet Spot) now buys each stock into all of them together at the close, instead of one strategy's whole list and then the next. Each strategy still keeps its own position limit and funds checks."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2615/qfam-v2615.apk",
+  "notes": "New: \ud83d\udcd0 Entry drift report in Close automation \u2014 shows how far buys had already risen since their snapshot and how those buys did, so we can see if a limit on the rise would help. Opens on demand, no cost otherwise."
 }
