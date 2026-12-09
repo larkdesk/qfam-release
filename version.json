@@ -1,6 +1,6 @@
 {
-  "version": 2615,
+  "version": 2616,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2615/qfam-v2615.apk",
-  "notes": "New: \ud83d\udcd0 Entry drift report in Close automation \u2014 shows how far buys had already risen since their snapshot and how those buys did, so we can see if a limit on the rise would help. Opens on demand, no cost otherwise."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2616/qfam-v2616.apk",
+  "notes": "Lab rule scoreboard: new By rule | By preset switch \u2014 the same buys summed per snapshot preset, ranked best to worst. The Entry drift report was removed again (it showed no real difference)."
 }
