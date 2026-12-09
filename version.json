@@ -1,6 +1,6 @@
 {
-  "version": 2630,
+  "version": 2631,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2630/qfam-v2630.apk",
-  "notes": "Orders lists: each day's header now also shows how much was bought and sold, and what the sells made (Portfolio Orders, Live and the Order Log)."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2631/qfam-v2631.apk",
+  "notes": "Fixed: the panel header now folds when you scroll without having to refresh first."
 }
