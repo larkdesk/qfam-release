@@ -1,6 +1,6 @@
 {
-  "version": 2618,
+  "version": 2619,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2618/qfam-v2618.apk",
-  "notes": "Behind-the-scenes cleanup: removed dead code (old Trading212/DeGiro helpers, unused classes and methods, unused imports and resources). No change in how the app works."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2619/qfam-v2619.apk",
+  "notes": "Faster Review panel load: the All Traded stage no longer reads every old closed trade (it took ~9 s on a big history). Background snapshot-saving and same-shares catch-up now stay out of the way of a loading screen."
 }
