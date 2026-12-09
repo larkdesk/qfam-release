@@ -1,6 +1,6 @@
 {
-  "version": 2631,
+  "version": 2632,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2631/qfam-v2631.apk",
-  "notes": "Fixed: the panel header now folds when you scroll without having to refresh first."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2632/qfam-v2632.apk",
+  "notes": "Portfolio: the top panel (summary, journey, actions) now slides away smoothly as you scroll the list and returns as you scroll back."
 }
