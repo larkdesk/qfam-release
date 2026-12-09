@@ -1,6 +1,6 @@
 {
-  "version": 2625,
+  "version": 2627,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2625/qfam-v2625.apk",
-  "notes": "Bug fixes and improvements (v2625)"
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2627/qfam-v2627.apk",
+  "notes": "Journey card for a mirrored strategy: the last row now counts only what your Alpaca account followed (SINCE MIRROR): closed trades of the mirror era plus open positions at Alpaca's prices, the same figures as the trade statistics and Unrealized. Same on the widget, Portfolio and account sheet."
 }
