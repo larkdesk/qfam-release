@@ -1,6 +1,6 @@
 {
-  "version": 2643,
+  "version": 2644,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2643/qfam-v2643.apk",
-  "notes": "Fix: Avg/day and recent avg are back to the correct dating (2642 shifted every day by one and showed wrong numbers). The Journey card now names the close it runs to (AT TUE CLOSE) - Alpaca publishes Wednesday's close later."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2644/qfam-v2644.apk",
+  "notes": "Review pass: Journey weekday names are right in any phone time zone; no leftover thread per strategy switch; comment and doc cleanups."
 }
