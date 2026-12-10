@@ -1,6 +1,6 @@
 {
-  "version": 2642,
+  "version": 2643,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2642/qfam-v2642.apk",
-  "notes": "Fix: daily history points are now dated by their own trading day (the Avg/day step showed Mon\u2192Tue instead of Tue\u2192Wed). Long-press the Journey card in Portfolio for a History check."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2643/qfam-v2643.apk",
+  "notes": "Fix: Avg/day and recent avg are back to the correct dating (2642 shifted every day by one and showed wrong numbers). The Journey card now names the close it runs to (AT TUE CLOSE) - Alpaca publishes Wednesday's close later."
 }
