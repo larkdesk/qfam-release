@@ -1,6 +1,6 @@
 {
-  "version": 2640,
+  "version": 2641,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2640/qfam-v2640.apk",
-  "notes": "Journey card: recent average per day (last 16 days) and the last day's change on the average, with a calmer layout everywhere. Updater: more robust download, always names the cause if it fails."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2641/qfam-v2641.apk",
+  "notes": "Journey card: the Avg/day step now names its sessions (e.g. Tue\u2192Wed) and keeps one decimal. Updater: reads version.json first."
 }
