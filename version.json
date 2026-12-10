@@ -1,6 +1,6 @@
 {
-  "version": 2644,
+  "version": 2645,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2644/qfam-v2644.apk",
-  "notes": "Review pass: Journey weekday names are right in any phone time zone; no leftover thread per strategy switch; comment and doc cleanups."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2645/qfam-v2645.apk",
+  "notes": "New: Claude queue check - the live closing/at-open queue is researched by the Claude trader (verdict chips on cards, widget and queue rows; skip removes a buy, sell advice off by default; fails open). Closing orders sheet redesigned: one clean row per stock, one summary card, tidy bottom bar, same-account duplicates merged."
 }
