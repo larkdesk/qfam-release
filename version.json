@@ -1,6 +1,6 @@
 {
-  "version": 2646,
+  "version": 2647,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2646/qfam-v2646.apk",
-  "notes": "Claude check: notification when a check finishes (only when notable), buy rows show only the buy verdict, queue re-sent every 10 min if it differs, fresh-news re-checks 30 and 10 min before the buy, answers older than 90 min are not used."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2647/qfam-v2647.apk",
+  "notes": "Claude check per rule: choose what skip / caution / sell advice do for each automation rule. Existing rules keep today's behaviour automatically (skip skipped, caution bought last, sell advice off unless you had it on). Verdict chips and notifications say what each rule will do."
 }
