@@ -1,6 +1,6 @@
 {
-  "version": 2633,
+  "version": 2634,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2633/qfam-v2633.apk",
-  "notes": "Portfolio/Live: the position date headers (Today / Yesterday / Last week) now match the local list for a mirrored account."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2634/qfam-v2634.apk",
+  "notes": "Fixed: a mirrored buy filling fewer shares no longer records a tiny phantom sale (URBN); the panel header no longer snaps back while scrolling."
 }
