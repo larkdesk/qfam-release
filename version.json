@@ -1,6 +1,6 @@
 {
-  "version": 2645,
+  "version": 2646,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2645/qfam-v2645.apk",
-  "notes": "New: Claude queue check - the live closing/at-open queue is researched by the Claude trader (verdict chips on cards, widget and queue rows; skip removes a buy, sell advice off by default; fails open). Closing orders sheet redesigned: one clean row per stock, one summary card, tidy bottom bar, same-account duplicates merged."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2646/qfam-v2646.apk",
+  "notes": "Claude check: notification when a check finishes (only when notable), buy rows show only the buy verdict, queue re-sent every 10 min if it differs, fresh-news re-checks 30 and 10 min before the buy, answers older than 90 min are not used."
 }
