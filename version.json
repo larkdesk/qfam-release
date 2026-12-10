@@ -1,6 +1,6 @@
 {
-  "version": 2639,
+  "version": 2640,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2639/qfam-v2639.apk",
-  "notes": "Scrolling: more room for the lists. The automation bar now scrolls away with the header, and the header stays out of the way while you scroll up through a list (it returns at the top)."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2640/qfam-v2640.apk",
+  "notes": "Journey card: recent average per day (last 16 days) and the last day's change on the average, with a calmer layout everywhere. Updater: more robust download, always names the cause if it fails."
 }
