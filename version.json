@@ -1,6 +1,6 @@
 {
-  "version": 2634,
+  "version": 2635,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2634/qfam-v2634.apk",
-  "notes": "Fixed: a mirrored buy filling fewer shares no longer records a tiny phantom sale (URBN); the panel header no longer snaps back while scrolling."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2635/qfam-v2635.apk",
+  "notes": "Smoother panel scrolling: the header follows your finger (no snapping) and returns as soon as you scroll up; the mirror era bar no longer hides under the toolbar. The phantom URBN sale is removed from the history on the next mirror sync (cash follows Alpaca)."
 }
