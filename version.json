@@ -1,6 +1,6 @@
 {
-  "version": 2648,
+  "version": 2649,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2648/qfam-v2648.apk",
-  "notes": "Claude now only shorts stocks at their month high, takes profit at 2.5%. New explainer card on Claude's trades."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2649/qfam-v2649.apk",
+  "notes": "Claude's trades redesigned: see your positions at a glance, tap any row for the details."
 }
