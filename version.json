@@ -1,6 +1,6 @@
 {
-  "version": 2658,
+  "version": 2659,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2658/qfam-v2658.apk",
-  "notes": "Claude's trades: folded cards now show the price from entry to now (open) or to exit (closed)."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2659/qfam-v2659.apk",
+  "notes": "Claude's trades: open positions now show when they were entered."
 }
