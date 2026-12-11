@@ -1,6 +1,6 @@
 {
-  "version": 2650,
+  "version": 2651,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2650/qfam-v2650.apk",
-  "notes": "Prices after the close now match: your cards and widget show Alpaca's overnight price on the \ud83c\udf19 line, and the Alpaca screen shows the closing price and profit underneath. Trade rules are unchanged."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2651/qfam-v2651.apk",
+  "notes": "Totals now match everywhere. While the market is closed, your widget, cards and headers use the same overnight price as Alpaca (marked \ud83c\udf19), with the closing price shown on each card. Sell rules are unchanged."
 }
