@@ -1,6 +1,6 @@
 {
-  "version": 2656,
+  "version": 2657,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2656/qfam-v2656.apk",
-  "notes": "Claude's trades: new Manage screen - budget in euros (total and per trade), pause Claude, add, switch and delete mirror accounts from the app."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2657/qfam-v2657.apk",
+  "notes": "Claude's trades: stop is now 8%; change the stop, target and time limit in Manage > Exit rules."
 }
