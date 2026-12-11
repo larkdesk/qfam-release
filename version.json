@@ -1,6 +1,6 @@
 {
-  "version": 2647,
+  "version": 2648,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2647/qfam-v2647.apk",
-  "notes": "Claude check per rule: choose what skip / caution / sell advice do for each automation rule. Existing rules keep today's behaviour automatically (skip skipped, caution bought last, sell advice off unless you had it on). Verdict chips and notifications say what each rule will do."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2648/qfam-v2648.apk",
+  "notes": "Claude now only shorts stocks at their month high, takes profit at 2.5%. New explainer card on Claude's trades."
 }
