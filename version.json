@@ -1,6 +1,6 @@
 {
-  "version": 2659,
+  "version": 2660,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2659/qfam-v2659.apk",
-  "notes": "Claude's trades: open positions now show when they were entered."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2660/qfam-v2660.apk",
+  "notes": "Claude's trades: closed trades show when they were entered and exited."
 }
