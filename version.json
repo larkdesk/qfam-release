@@ -1,6 +1,6 @@
 {
-  "version": 2661,
+  "version": 2662,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2661/qfam-v2661.apk",
-  "notes": "Claude's trades: sell one open trade now, or change its own take profit, from the trade's card."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2662/qfam-v2662.apk",
+  "notes": "Claude's trades: the account total says since which date (e.g. since 3 Nov) instead of 'since start'."
 }
