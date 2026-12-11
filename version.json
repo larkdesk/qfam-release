@@ -1,6 +1,6 @@
 {
-  "version": 2654,
+  "version": 2655,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2654/qfam-v2654.apk",
-  "notes": "New: a rule can buy at the close only when sellers show in the last 30 minutes (rule \u2192 Do \u2192 Only buy on a seller signal)."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2655/qfam-v2655.apk",
+  "notes": "Claude's trades: mirror accounts, paper or live, with a switch and a monitor view for each. Fixes the false 'Silent' warning."
 }
