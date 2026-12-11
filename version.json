@@ -1,6 +1,6 @@
 {
-  "version": 2655,
+  "version": 2656,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2655/qfam-v2655.apk",
-  "notes": "Claude's trades: mirror accounts, paper or live, with a switch and a monitor view for each. Fixes the false 'Silent' warning."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2656/qfam-v2656.apk",
+  "notes": "Claude's trades: new Manage screen - budget in euros (total and per trade), pause Claude, add, switch and delete mirror accounts from the app."
 }
