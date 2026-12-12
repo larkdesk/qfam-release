@@ -1,6 +1,6 @@
 {
-  "version": 2662,
+  "version": 2664,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2662/qfam-v2662.apk",
-  "notes": "Claude's trades: the account total says since which date (e.g. since 3 Nov) instead of 'since start'."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2664/qfam-v2664.apk",
+  "notes": "Claude's trades: the account total also says how many trading days it has been running (weekends and market holidays not counted)"
 }
