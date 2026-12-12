@@ -1,6 +1,6 @@
 {
-  "version": 2669,
+  "version": 2670,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2669/qfam-v2669.apk",
-  "notes": "Claude's trades: live prices every 15 s, near-stop / working signal on open trades, entry score on every trade with a does-the-score-work card, ideas rescanned every 5 minutes"
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2670/qfam-v2670.apk",
+  "notes": "Claude's trades: a trade held under an hour says held 31m, and the Ideas header reads not traded yet"
 }
