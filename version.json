@@ -1,6 +1,6 @@
 {
-  "version": 2670,
+  "version": 2671,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2670/qfam-v2670.apk",
-  "notes": "Claude's trades: a trade held under an hour says held 31m, and the Ideas header reads not traded yet"
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2671/qfam-v2671.apk",
+  "notes": "Budget: type your own amounts; the Claude trader sizes by your budget"
 }
