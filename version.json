@@ -1,6 +1,6 @@
 {
-  "version": 2664,
+  "version": 2665,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2664/qfam-v2664.apk",
-  "notes": "Claude's trades: the account total also says how many trading days it has been running (weekends and market holidays not counted)"
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2665/qfam-v2665.apk",
+  "notes": "Claude's trades: a Sell all button on the Open tab closes every open trade, including the copies on your mirror accounts"
 }
