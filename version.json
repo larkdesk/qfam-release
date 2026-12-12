@@ -1,6 +1,6 @@
 {
-  "version": 2665,
+  "version": 2666,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2665/qfam-v2665.apk",
-  "notes": "Claude's trades: a Sell all button on the Open tab closes every open trade, including the copies on your mirror accounts"
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2666/qfam-v2666.apk",
+  "notes": "Claude's trades: compact sheets, swipe between tabs, month charts on every card, and an Enter button on listed ideas"
 }
