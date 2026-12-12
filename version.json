@@ -1,6 +1,6 @@
 {
-  "version": 2666,
+  "version": 2667,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2666/qfam-v2666.apk",
-  "notes": "Claude's trades: compact sheets, swipe between tabs, month charts on every card, and an Enter button on listed ideas"
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2667/qfam-v2667.apk",
+  "notes": "Claude's trades: the account total reads on one line, e.g. +1.7% since 21 Nov \u00b7 15d"
 }
