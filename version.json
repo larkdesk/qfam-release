@@ -1,6 +1,6 @@
 {
-  "version": 2673,
+  "version": 2674,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2673/qfam-v2673.apk",
-  "notes": "Trading has its own tab (after Finance) instead of the slide-up panel; the app reopens on your last tab"
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2674/qfam-v2674.apk",
+  "notes": "Trade tab fixes: no more stuck faded screen; swipe past the first or last Trade page to reach Finance or My Stocks"
 }
