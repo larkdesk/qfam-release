@@ -1,6 +1,6 @@
 {
-  "version": 2674,
+  "version": 2675,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2674/qfam-v2674.apk",
-  "notes": "Trade tab fixes: no more stuck faded screen; swipe past the first or last Trade page to reach Finance or My Stocks"
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2675/qfam-v2675.apk",
+  "notes": "Fixes the Notification Center crash and freeze with All selected. Mark all read now stops all reminders straight away."
 }
