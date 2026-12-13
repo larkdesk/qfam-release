@@ -1,6 +1,6 @@
 {
-  "version": 2676,
+  "version": 2677,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2676/qfam-v2676.apk",
-  "notes": "Claude's trades: every card now says in plain words why, including what Claude thinks of each idea."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2677/qfam-v2677.apk",
+  "notes": "Claude's trades: held cards show why, and the price line no longer crosses the text."
 }
