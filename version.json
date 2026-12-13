@@ -1,6 +1,6 @@
 {
-  "version": 2678,
+  "version": 2679,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2678/qfam-v2678.apk",
-  "notes": "Claude's trades: older messages now read in everyday words."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2679/qfam-v2679.apk",
+  "notes": "Fixes: \"Mark all read\" no longer silences an alert that arrives while it is saving; open groups in the Notification Center stay open; Claude's older messages are reworded more carefully and an earlier view is marked as earlier; the Trade pages swipe without the shrink effect."
 }
