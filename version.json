@@ -1,6 +1,6 @@
 {
-  "version": 2672,
+  "version": 2673,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2672/qfam-v2672.apk",
-  "notes": "Alpaca maintenance and outages are shown clearly (also on the widget); the Position Monitor rests on weekends and holidays"
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2673/qfam-v2673.apk",
+  "notes": "Trading has its own tab (after Finance) instead of the slide-up panel; the app reopens on your last tab"
 }
