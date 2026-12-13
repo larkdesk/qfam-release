@@ -1,6 +1,6 @@
 {
-  "version": 2675,
+  "version": 2676,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2675/qfam-v2675.apk",
-  "notes": "Fixes the Notification Center crash and freeze with All selected. Mark all read now stops all reminders straight away."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2676/qfam-v2676.apk",
+  "notes": "Claude's trades: every card now says in plain words why, including what Claude thinks of each idea."
 }
