@@ -1,6 +1,6 @@
 {
-  "version": 2693,
+  "version": 2694,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2693/qfam-v2693.apk",
-  "notes": "Claude's trades: today's and open gains now also show as a percentage of the money invested, in the app and the widget."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2694/qfam-v2694.apk",
+  "notes": "Claude's trades: the Sell button now offers All, Winners only, Losers only, or At target (buy back once it is X% better, from entry or from the price now)."
 }
