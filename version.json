@@ -1,6 +1,6 @@
 {
-  "version": 2680,
+  "version": 2681,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2680/qfam-v2680.apk",
-  "notes": "Claude's exit rules: \"Gives up after\" now goes up to 60 trading days, with buttons for 5, 10, 20 and 40."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2681/qfam-v2681.apk",
+  "notes": "Claude's trades and the currency converter no longer open as several copies."
 }
