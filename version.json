@@ -1,6 +1,6 @@
 {
-  "version": 2702,
+  "version": 2703,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2702/qfam-v2702.apk",
-  "notes": "Claude: one account button for any number of accounts (grid and swipe in the app, list on the widget). Slimmer Manage and widget; pause is now in Manage."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2703/qfam-v2703.apk",
+  "notes": "Claude widget: the \ud83e\udd16 button opens Claude's trades on the account you are looking at."
 }
