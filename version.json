@@ -1,6 +1,6 @@
 {
-  "version": 2698,
+  "version": 2699,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2698/qfam-v2698.apk",
-  "notes": "Claude's open trades are now grouped by entry date with the same headers as your own positions: profit, today's move, up/down, progress to the targets and what was already sold. Also in the widget."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2699/qfam-v2699.apk",
+  "notes": "Claude's trades: tap Claude or a mirror account to see its trades (above the bottom buttons and in Manage). Fixes from a code review."
 }
