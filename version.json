@@ -1,6 +1,6 @@
 {
-  "version": 2697,
+  "version": 2698,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2697/qfam-v2697.apk",
-  "notes": "Claude's trades: waiting orders now show their progress (shares filled, what is left, average price and money made). A closing trade says Closing now while the market is open."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2698/qfam-v2698.apk",
+  "notes": "Claude's open trades are now grouped by entry date with the same headers as your own positions: profit, today's move, up/down, progress to the targets and what was already sold. Also in the widget."
 }
