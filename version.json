@@ -1,6 +1,6 @@
 {
-  "version": 2681,
+  "version": 2682,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2681/qfam-v2681.apk",
-  "notes": "Claude's trades and the currency converter no longer open as several copies."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2682/qfam-v2682.apk",
+  "notes": "New: a Claude home-screen widget (open trades, risk limits, pause button). Claude's trades now have risk levels (Careful, Balanced, Bold) under Manage, and a short is bought back before its company reports results."
 }
