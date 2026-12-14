@@ -1,6 +1,6 @@
 {
-  "version": 2699,
+  "version": 2700,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2699/qfam-v2699.apk",
-  "notes": "Claude's trades: tap Claude or a mirror account to see its trades (above the bottom buttons and in Manage). Fixes from a code review."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2700/qfam-v2700.apk",
+  "notes": "Claude's trades: a trade missing from a mirror account shows a Copy button (all accounts or one, at the price now)."
 }
