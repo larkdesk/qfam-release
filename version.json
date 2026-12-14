@@ -1,6 +1,6 @@
 {
-  "version": 2686,
+  "version": 2689,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2686/qfam-v2686.apk",
-  "notes": "Claude widget: each trade now has its month's price chart behind it, like the cards in the app."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2689/qfam-v2689.apk",
+  "notes": "Claude widget: trades are listed in the same order as in the app (best first), and the chart behind them fades gently under the gain numbers."
 }
