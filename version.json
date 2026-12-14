@@ -1,6 +1,6 @@
 {
-  "version": 2707,
+  "version": 2708,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2707/qfam-v2707.apk",
-  "notes": "Add cash now shows your portfolio, invested money, free cash, budget left and what you already hold in that stock, with a new wallet icon."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2708/qfam-v2708.apk",
+  "notes": "Claude now digs deeper into each idea (news, web, price history, results date). Open an idea card to see What Claude found. The research also guides what Claude shorts."
 }
