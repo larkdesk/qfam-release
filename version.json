@@ -1,6 +1,6 @@
 {
-  "version": 2689,
+  "version": 2690,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2689/qfam-v2689.apk",
-  "notes": "Claude widget: trades are listed in the same order as in the app (best first), and the chart behind them fades gently under the gain numbers."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2690/qfam-v2690.apk",
+  "notes": "Claude widget: the chart line behind each trade no longer fades; it looks as it does in the app."
 }
