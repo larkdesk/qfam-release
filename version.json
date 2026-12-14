@@ -1,6 +1,6 @@
 {
-  "version": 2709,
+  "version": 2710,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2709/qfam-v2709.apk",
-  "notes": "Card charts now show the year and the last month together: the month is stretched and coloured after a dotted line."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2710/qfam-v2710.apk",
+  "notes": "Claude widget: no more false 'Mac not answering' after viewing a mirror account. The year line on the cards is dimmer, so prices read clearly."
 }
