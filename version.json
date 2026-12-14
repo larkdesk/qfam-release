@@ -1,6 +1,6 @@
 {
-  "version": 2684,
+  "version": 2685,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2684/qfam-v2684.apk",
-  "notes": "Fixes a crash when a popup appeared after its screen had closed. The Risk panel is now compact, with the levels at the bottom."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2685/qfam-v2685.apk",
+  "notes": "Claude widget: tap a trade to open its floating chart. The target label now says how much further the price has to move (for example 6.3% to go)."
 }
