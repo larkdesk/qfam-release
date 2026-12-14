@@ -1,6 +1,6 @@
 {
-  "version": 2691,
+  "version": 2692,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2691/qfam-v2691.apk",
-  "notes": "Claude's trades: 'Could lose' is now counted from your entry prices, so a winning trade no longer makes it grow. Plainer wording for risk, targets, stops and company results."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2692/qfam-v2692.apk",
+  "notes": "Claude's trades: budget amounts now follow your currency setting (dollars or euros), including what you type in."
 }
