@@ -1,6 +1,6 @@
 {
-  "version": 2695,
+  "version": 2696,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2695/qfam-v2695.apk",
-  "notes": "Claude's trade cards and widget now show the money made at the target and lost at the stop. Review list: faster queue reading."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2696/qfam-v2696.apk",
+  "notes": "Claude's trades: selling now works in the pre-market (Winners, Losers, All and Sell now). A limit order near the price; anything left is sold at the open."
 }
