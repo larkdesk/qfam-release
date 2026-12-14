@@ -1,6 +1,6 @@
 {
-  "version": 2706,
+  "version": 2707,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2706/qfam-v2706.apk",
-  "notes": "Claude's trades: add cash to an open position (open the card, tap Add cash). Choose the amount and account; stop and target then cover all of it."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2707/qfam-v2707.apk",
+  "notes": "Add cash now shows your portfolio, invested money, free cash, budget left and what you already hold in that stock, with a new wallet icon."
 }
