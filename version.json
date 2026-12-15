@@ -1,6 +1,6 @@
 {
-  "version": 2722,
+  "version": 2723,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2722/qfam-v2722.apk",
-  "notes": "Invested now includes shorts (it showed 0 when every trade was a short), and the widget shows an Invested line too"
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2723/qfam-v2723.apk",
+  "notes": "Widget: the Invested amount moved to the top, between the balance and the change"
 }
