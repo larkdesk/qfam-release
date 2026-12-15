@@ -1,6 +1,6 @@
 {
-  "version": 2713,
+  "version": 2714,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2713/qfam-v2713.apk",
-  "notes": "Entering an idea Claude passed on or is waiting on now warns first, shows Claude's reason and how old it is, and says to recheck; the button reads Enter anyway"
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2714/qfam-v2714.apk",
+  "notes": "Open positions now show the latest news the Mac found on the stock, or that there is none, with how old it is; why the trade was entered moves under the tap"
 }
