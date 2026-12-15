@@ -1,6 +1,6 @@
 {
-  "version": 2719,
+  "version": 2720,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2719/qfam-v2719.apk",
-  "notes": "Widget: mirrored accounts now show the portfolio change since the start, like Claude's own account."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2720/qfam-v2720.apk",
+  "notes": "Mirror accounts now show the risk level and 'Could lose X of Y' (counted on that account's own trades), in the app and the widget."
 }
