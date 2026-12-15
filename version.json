@@ -1,6 +1,6 @@
 {
-  "version": 2715,
+  "version": 2716,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2715/qfam-v2715.apk",
-  "notes": "Every Claude card and the widget show the latest news on a held stock (looked at every 10 minutes) and why it was entered; trades copied to a mirror account show Claude's own entry reason instead of Mirror of Claude"
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2716/qfam-v2716.apk",
+  "notes": "Today, open and closed now all show their percentage of the account, the same on the app's top card and the widget"
 }
