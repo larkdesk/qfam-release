@@ -1,6 +1,6 @@
 {
-  "version": 2717,
+  "version": 2718,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2717/qfam-v2717.apk",
-  "notes": "Take cash out: on a copied trade, sell part of it (buy part back for a short). Shows what is locked in, what is left and free cash after; the rest keeps its stop and target."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2718/qfam-v2718.apk",
+  "notes": "Add cash / Take out now say which account's copy they change; Claude's own account is not touched."
 }
