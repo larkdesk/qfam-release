@@ -1,6 +1,6 @@
 {
-  "version": 2710,
+  "version": 2711,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2710/qfam-v2710.apk",
-  "notes": "Claude widget: no more false 'Mac not answering' after viewing a mirror account. The year line on the cards is dimmer, so prices read clearly."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2711/qfam-v2711.apk",
+  "notes": "Claude trades: a notice when Claude wants to short a stock but money or the account stops it; follow your own stocks and see Claude's view before you enter; open the chart straight from any card; a collapsible timeline by day; tabs swipe with your finger like the other panels in a new rounded strip; the widget shows balance, change since start, today, open and closed"
 }
