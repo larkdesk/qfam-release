@@ -1,6 +1,6 @@
 {
-  "version": 2718,
+  "version": 2719,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2718/qfam-v2718.apk",
-  "notes": "Add cash / Take out now say which account's copy they change; Claude's own account is not touched."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2719/qfam-v2719.apk",
+  "notes": "Widget: mirrored accounts now show the portfolio change since the start, like Claude's own account."
 }
