@@ -1,6 +1,6 @@
 {
-  "version": 2712,
+  "version": 2713,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2712/qfam-v2712.apk",
-  "notes": "Claude trades are less crowded: slimmer Follow row, one-line tabs, no account banner on Ideas; a quiet chart icon beside the symbol on every card; your own ideas say whether Alpaca lets you short them; the stall report now lists database connections"
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2713/qfam-v2713.apk",
+  "notes": "Entering an idea Claude passed on or is waiting on now warns first, shows Claude's reason and how old it is, and says to recheck; the button reads Enter anyway"
 }
