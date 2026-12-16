@@ -1,6 +1,6 @@
 {
-  "version": 2731,
+  "version": 2732,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2731/qfam-v2731.apk",
-  "notes": "Shorter news line on trade cards; more gap in the widget"
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2732/qfam-v2732.apk",
+  "notes": "Claude check notification says your stocks, (yours)/(queued buy); note-only answers stay quiet"
 }
