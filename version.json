@@ -1,6 +1,6 @@
 {
-  "version": 2725,
+  "version": 2726,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2725/qfam-v2725.apk",
-  "notes": "Claude's Ideas tab is calmer: one group open at a time, the best few cards with Show more. New Runaway watch lists stocks that rose too fast to short, for Claude to judge and watch for the stall"
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2726/qfam-v2726.apk",
+  "notes": "Widget Open cards are lighter: one line under each card instead of news plus reason"
 }
