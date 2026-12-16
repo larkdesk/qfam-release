@@ -1,6 +1,6 @@
 {
-  "version": 2723,
+  "version": 2724,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2723/qfam-v2723.apk",
-  "notes": "Widget: the Invested amount moved to the top, between the balance and the change"
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2724/qfam-v2724.apk",
+  "notes": "Review cards have a \ud83e\udd16 button: one tap sends the stock to Claude to judge for shorting while you keep scrolling. A \ud83e\udd16 edge tab opens Claude's trades from any screen"
 }
