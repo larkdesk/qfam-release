@@ -1,6 +1,6 @@
 {
-  "version": 2730,
+  "version": 2731,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2730/qfam-v2730.apk",
-  "notes": "News says checked X ago instead of just now; widget cards keep the entry reason under the news"
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2731/qfam-v2731.apk",
+  "notes": "Shorter news line on trade cards; more gap in the widget"
 }
