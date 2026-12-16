@@ -1,6 +1,6 @@
 {
-  "version": 2733,
+  "version": 2734,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2733/qfam-v2733.apk",
-  "notes": "Mirror switch: off stops automatic copying, copy by hand still works"
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2734/qfam-v2734.apk",
+  "notes": "Enter ideas by hand into the account you are viewing; Claude never closes that entry"
 }
