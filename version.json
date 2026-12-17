@@ -1,6 +1,6 @@
 {
-  "version": 2743,
+  "version": 2744,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2743/qfam-v2743.apk",
-  "notes": "Near year high filter"
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2744/qfam-v2744.apk",
+  "notes": "Stops moving by themselves: a setting per account"
 }
