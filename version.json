@@ -1,6 +1,6 @@
 {
-  "version": 2747,
+  "version": 2748,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2747/qfam-v2747.apk",
-  "notes": "Open trades: not scored now when off the ideas list"
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2748/qfam-v2748.apk",
+  "notes": "Overnight prints (20:00-04:00 NY) are found by the pre-market scan"
 }
