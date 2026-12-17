@@ -1,6 +1,6 @@
 {
-  "version": 2746,
+  "version": 2747,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2746/qfam-v2746.apk",
-  "notes": "Open trades show stretch at entry and now (fix)"
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2747/qfam-v2747.apk",
+  "notes": "Open trades: not scored now when off the ideas list"
 }
