@@ -1,6 +1,6 @@
 {
-  "version": 2748,
+  "version": 2749,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2748/qfam-v2748.apk",
-  "notes": "Overnight prints (20:00-04:00 NY) are found by the pre-market scan"
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2749/qfam-v2749.apk",
+  "notes": "Spike scan: newest sessions first"
 }
