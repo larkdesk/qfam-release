@@ -1,6 +1,6 @@
 {
-  "version": 2735,
+  "version": 2736,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2735/qfam-v2735.apk",
-  "notes": "Short ideas show Ready / Wait / Pass with the stretch score as a chip, ranked ready first; passed ideas last"
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2736/qfam-v2736.apk",
+  "notes": "Held ideas first, stale Ready counts as Wait, stretch on idea cards"
 }
