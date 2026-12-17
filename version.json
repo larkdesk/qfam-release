@@ -1,6 +1,6 @@
 {
-  "version": 2740,
+  "version": 2741,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2740/qfam-v2740.apk",
-  "notes": "Down pre-market preset uses the live pre-market price"
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2741/qfam-v2741.apk",
+  "notes": "Down pre-market filter: live pre-market only, price must be down"
 }
