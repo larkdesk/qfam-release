@@ -1,6 +1,6 @@
 {
-  "version": 2761,
+  "version": 2762,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2761/qfam-v2761.apk",
-  "notes": "Check button: progress bar, separate list/checked times, honest failure reasons, no stuck Checking, spam press feedback"
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2762/qfam-v2762.apk",
+  "notes": "Check progress says taking longer than usual when a run overruns its estimate"
 }
