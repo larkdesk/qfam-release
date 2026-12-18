@@ -1,6 +1,6 @@
 {
-  "version": 2757,
+  "version": 2758,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2757/qfam-v2757.apk",
-  "notes": "Insider filings: only market sales and purchases count"
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2758/qfam-v2758.apk",
+  "notes": "Held idea cards show the real position (side, profit, days, own stop/target); your own ideas now carry the stretch score like the others"
 }
