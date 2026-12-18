@@ -1,6 +1,6 @@
 {
-  "version": 2755,
+  "version": 2756,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2755/qfam-v2755.apk",
-  "notes": "Floating chart restored"
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2756/qfam-v2756.apk",
+  "notes": "Network change no longer leaves charts waiting on dead connections"
 }
