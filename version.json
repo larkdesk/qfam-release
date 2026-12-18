@@ -1,6 +1,6 @@
 {
-  "version": 2762,
+  "version": 2763,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2762/qfam-v2762.apk",
-  "notes": "Check progress says taking longer than usual when a run overruns its estimate"
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2763/qfam-v2763.apk",
+  "notes": "Claude's trades: charts reuse their bitmap, tabs no longer built twice, widget no longer re-reads the cache each minute"
 }
