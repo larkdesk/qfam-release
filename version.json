@@ -1,6 +1,6 @@
 {
-  "version": 2750,
+  "version": 2751,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2750/qfam-v2750.apk",
-  "notes": "Spike scan covers the Market list"
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2751/qfam-v2751.apk",
+  "notes": "Market cards show stored spikes (TKO night print)"
 }
