@@ -1,6 +1,6 @@
 {
-  "version": 2758,
+  "version": 2759,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2758/qfam-v2758.apk",
-  "notes": "Held idea cards show the real position (side, profit, days, own stop/target); your own ideas now carry the stretch score like the others"
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2759/qfam-v2759.apk",
+  "notes": "Held idea cards show Claude's call (Ready/Wait/Pass) like the others; own ideas show stretch score"
 }
