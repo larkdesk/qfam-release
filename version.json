@@ -1,6 +1,6 @@
 {
-  "version": 2753,
+  "version": 2754,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2753/qfam-v2753.apk",
-  "notes": "Fix app restarts (memory), faster floating chart"
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2754/qfam-v2754.apk",
+  "notes": "Floating chart draws again"
 }
