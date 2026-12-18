@@ -1,6 +1,6 @@
 {
-  "version": 2764,
+  "version": 2765,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2764/qfam-v2764.apk",
-  "notes": "Claude's trades: price triggers on idea cards, folded Schedule and triggers panel, lighter header, timeline shows each call once"
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2765/qfam-v2765.apk",
+  "notes": "Idea cards: info chips for the trigger, scan signs, how old Claude's call is, and for held stocks profit, distance to stop and day count"
 }
