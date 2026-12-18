@@ -1,6 +1,6 @@
 {
-  "version": 2752,
+  "version": 2753,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2752/qfam-v2752.apk",
-  "notes": "Review search kept across app restarts"
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2753/qfam-v2753.apk",
+  "notes": "Fix app restarts (memory), faster floating chart"
 }
