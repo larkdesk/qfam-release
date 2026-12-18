@@ -1,6 +1,6 @@
 {
-  "version": 2759,
+  "version": 2760,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2759/qfam-v2759.apk",
-  "notes": "Held idea cards show Claude's call (Ready/Wait/Pass) like the others; own ideas show stretch score"
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2760/qfam-v2760.apk",
+  "notes": "Exit rules: the line under the open-trades switch follows the switch"
 }
