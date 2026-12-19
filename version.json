@@ -1,6 +1,6 @@
 {
-  "version": 2765,
+  "version": 2766,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2765/qfam-v2765.apk",
-  "notes": "Idea cards: info chips for the trigger, scan signs, how old Claude's call is, and for held stocks profit, distance to stop and day count"
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2766/qfam-v2766.apk",
+  "notes": "Exit rules: your own stop can now go up to 50% (was 15%), and the box with your own number keeps its pencil."
 }
