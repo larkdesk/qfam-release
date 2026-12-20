@@ -1,6 +1,6 @@
 {
-  "version": 2767,
+  "version": 2768,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2767/qfam-v2767.apk",
-  "notes": "Waiting stocks now turn Ready as soon as they start sliding, and show the price they would be ready below."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2768/qfam-v2768.apk",
+  "notes": "The 1-year chart behind the cards is easier to see."
 }
