@@ -1,6 +1,6 @@
 {
-  "version": 2769,
+  "version": 2770,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2769/qfam-v2769.apk",
-  "notes": "The chart behind Claude cards and the Claude widget is easier to see."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2770/qfam-v2770.apk",
+  "notes": "The year chart looks the same on every card and widget: the teal line of the Review cards instead of grey."
 }
