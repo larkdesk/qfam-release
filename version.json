@@ -1,6 +1,6 @@
 {
-  "version": 2778,
+  "version": 2779,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2778/qfam-v2778.apk",
-  "notes": "Day chart back to the full-day axis (undoes the zoom from the last build)."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2779/qfam-v2779.apk",
+  "notes": "Claude's trades opens instantly with the last state and updates the numbers; a failed first load retries by itself instead of hanging on Loading."
 }
