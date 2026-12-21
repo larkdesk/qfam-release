@@ -1,6 +1,6 @@
 {
-  "version": 2775,
+  "version": 2776,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2775/qfam-v2775.apk",
-  "notes": "Day chart: matches the account value you saw (live readings kept), refreshes by itself when the widget is refreshed, and local strategies get it in their summary panel."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2776/qfam-v2776.apk",
+  "notes": "The widget's day chart now draws the same Today figure the widget shows, so the chart and the number match."
 }
