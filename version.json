@@ -1,6 +1,6 @@
 {
-  "version": 2771,
+  "version": 2772,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2771/qfam-v2771.apk",
-  "notes": "New: a chart of how your account moved through the day, pre-market and after-hours included, on the Claude and account panels and on the widgets."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2772/qfam-v2772.apk",
+  "notes": "The account day chart now moves live: it reads your account every few seconds while it is on screen."
 }
