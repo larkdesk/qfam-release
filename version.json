@@ -1,6 +1,6 @@
 {
-  "version": 2770,
+  "version": 2771,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2770/qfam-v2770.apk",
-  "notes": "The year chart looks the same on every card and widget: the teal line of the Review cards instead of grey."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2771/qfam-v2771.apk",
+  "notes": "New: a chart of how your account moved through the day, pre-market and after-hours included, on the Claude and account panels and on the widgets."
 }
