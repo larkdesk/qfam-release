@@ -1,6 +1,6 @@
 {
-  "version": 2773,
+  "version": 2774,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2773/qfam-v2773.apk",
-  "notes": "The account day chart is kept through restarts, so widgets show it reliably; local strategy blocks get it too."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2774/qfam-v2774.apk",
+  "notes": "The account day chart now shows numbers: high, low, where you stand now with the time, and market open/close."
 }
