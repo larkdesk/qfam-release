@@ -1,6 +1,6 @@
 {
-  "version": 2772,
+  "version": 2773,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2772/qfam-v2772.apk",
-  "notes": "The account day chart now moves live: it reads your account every few seconds while it is on screen."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2773/qfam-v2773.apk",
+  "notes": "The account day chart is kept through restarts, so widgets show it reliably; local strategy blocks get it too."
 }
