@@ -1,6 +1,6 @@
 {
-  "version": 2776,
+  "version": 2777,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2776/qfam-v2776.apk",
-  "notes": "The widget's day chart now draws the same Today figure the widget shows, so the chart and the number match."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2777/qfam-v2777.apk",
+  "notes": "Day chart zooms to the day so far so the line uses the full width, and its labels no longer overlap."
 }
