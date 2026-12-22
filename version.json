@@ -1,6 +1,6 @@
 {
-  "version": 2788,
+  "version": 2789,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2788/qfam-v2788.apk",
-  "notes": "Can't open card: filter by reason, tap a stock for its details, chart and Review card"
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2789/qfam-v2789.apk",
+  "notes": "Fix crash when switching to Claude's account; Ideas count chips now filter"
 }
