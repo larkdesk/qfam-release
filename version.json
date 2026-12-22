@@ -1,6 +1,6 @@
 {
-  "version": 2785,
+  "version": 2786,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2785/qfam-v2785.apk",
-  "notes": "Day chart: same height everywhere, labels at the high, the low and the end without overlapping."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2786/qfam-v2786.apk",
+  "notes": "Ideas page redesigned to skim: blocked stocks grouped by reason as chips, and every section shows its key numbers as chips."
 }
