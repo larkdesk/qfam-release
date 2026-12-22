@@ -1,6 +1,6 @@
 {
-  "version": 2786,
+  "version": 2787,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2786/qfam-v2786.apk",
-  "notes": "Ideas page redesigned to skim: blocked stocks grouped by reason as chips, and every section shows its key numbers as chips."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2787/qfam-v2787.apk",
+  "notes": "Ideas page: the top card and idea cards use chips (next look, triggers, Fed, risk and reward, why a stock can't be opened)."
 }
