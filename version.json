@@ -1,6 +1,6 @@
 {
-  "version": 2781,
+  "version": 2782,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2781/qfam-v2781.apk",
-  "notes": "Day chart: the end label and the low label no longer overlap the line or the time labels."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2782/qfam-v2782.apk",
+  "notes": "Widget day chart: the end label no longer sits on the zero line."
 }
