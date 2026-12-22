@@ -1,6 +1,6 @@
 {
-  "version": 2782,
+  "version": 2783,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2782/qfam-v2782.apk",
-  "notes": "Widget day chart: the end label no longer sits on the zero line."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2783/qfam-v2783.apk",
+  "notes": "Day chart labels never sit on the line or the zero line; losses are written below zero, gains above (panel and widget alike)."
 }
