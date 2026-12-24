@@ -1,6 +1,6 @@
 {
-  "version": 2790,
+  "version": 2791,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2790/qfam-v2790.apk",
-  "notes": "Claude's trades: one-tap Review / Position switch on every card"
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2791/qfam-v2791.apk",
+  "notes": "Claude's trades: tap a card to step closed, trade, Review; long press for the chart; no icons"
 }
