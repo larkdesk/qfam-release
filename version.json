@@ -1,6 +1,6 @@
 {
-  "version": 2793,
+  "version": 2794,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2793/qfam-v2793.apk",
-  "notes": "Close a position in one account from Claude's trades"
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2794/qfam-v2794.apk",
+  "notes": "Clearer close button wording"
 }
