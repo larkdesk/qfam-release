@@ -1,6 +1,6 @@
 {
-  "version": 2791,
+  "version": 2792,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2791/qfam-v2791.apk",
-  "notes": "Claude's trades: tap a card to step closed, trade, Review; long press for the chart; no icons"
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2792/qfam-v2792.apk",
+  "notes": "Claude's trades: tap a card and the Review card is first; no icons"
 }
