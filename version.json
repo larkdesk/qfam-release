@@ -1,6 +1,6 @@
 {
-  "version": 2789,
+  "version": 2790,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2789/qfam-v2789.apk",
-  "notes": "Fix crash when switching to Claude's account; Ideas count chips now filter"
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2790/qfam-v2790.apk",
+  "notes": "Claude's trades: one-tap Review / Position switch on every card"
 }
