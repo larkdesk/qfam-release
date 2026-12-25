@@ -1,6 +1,6 @@
 {
-  "version": 2795,
+  "version": 2796,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2795/qfam-v2795.apk",
-  "notes": "Failed retest: new Ideas category and Review preset (ran up fast, pulled back, could not retake the high today)"
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2796/qfam-v2796.apk",
+  "notes": "Failed retest: peak must be recent (2 days before today)"
 }
