@@ -1,6 +1,6 @@
 {
-  "version": 2797,
+  "version": 2798,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2797/qfam-v2797.apk",
-  "notes": "Failed retest now matches the GTN shape"
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2798/qfam-v2798.apk",
+  "notes": "Claude shorts failed retests instead of month highs; wider scan"
 }
