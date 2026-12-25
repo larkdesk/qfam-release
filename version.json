@@ -1,6 +1,6 @@
 {
-  "version": 2799,
+  "version": 2800,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2799/qfam-v2799.apk",
-  "notes": "Ideas lists: a \u22ee on every header to clear the passed, clear the list, or clear everything and start over"
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2800/qfam-v2800.apk",
+  "notes": "Ideas list menus: each header has its own options only; stopping to follow asks first"
 }
