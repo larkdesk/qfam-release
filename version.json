@@ -1,6 +1,6 @@
 {
-  "version": 2804,
+  "version": 2805,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2804/qfam-v2804.apk",
-  "notes": "Review failed retest measured like Claude's list (session highs), so it matches again"
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2805/qfam-v2805.apk",
+  "notes": "Cleared Ideas lists stay hidden for the trading day; failed-retest wording and earnings safety on the Mac"
 }
