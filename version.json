@@ -1,6 +1,6 @@
 {
-  "version": 2802,
+  "version": 2803,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2802/qfam-v2802.apk",
-  "notes": "Ideas: shorts ordered by the stretch score, held first"
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2803/qfam-v2803.apk",
+  "notes": "Review failed-retest filter matches Claude's list rule; Ideas order: Claude's call first, then score"
 }
