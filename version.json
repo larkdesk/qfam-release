@@ -1,6 +1,6 @@
 {
-  "version": 2796,
+  "version": 2797,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2796/qfam-v2796.apk",
-  "notes": "Failed retest: peak must be recent (2 days before today)"
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2797/qfam-v2797.apk",
+  "notes": "Failed retest now matches the GTN shape"
 }
