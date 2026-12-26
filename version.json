@@ -1,6 +1,6 @@
 {
-  "version": 2807,
+  "version": 2808,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2807/qfam-v2807.apk",
-  "notes": "A copy account's banner says its open trades follow Claude's stop, target and days even when copying is switched off"
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2808/qfam-v2808.apk",
+  "notes": "A copy account's target is 3.5% of its own entry; a target waiting for the open shows the new price; ideas re-priced"
 }
