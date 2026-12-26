@@ -1,6 +1,6 @@
 {
-  "version": 2805,
+  "version": 2806,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2805/qfam-v2805.apk",
-  "notes": "Cleared Ideas lists stay hidden for the trading day; failed-retest wording and earnings safety on the Mac"
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2806/qfam-v2806.apk",
+  "notes": "Saving the exit rules always updates the open trades, the accounts that copy them and the ideas"
 }
