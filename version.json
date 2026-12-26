@@ -1,6 +1,6 @@
 {
-  "version": 2808,
+  "version": 2809,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2808/qfam-v2808.apk",
-  "notes": "A copy account's target is 3.5% of its own entry; a target waiting for the open shows the new price; ideas re-priced"
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2809/qfam-v2809.apk",
+  "notes": "Idea cards' stop and target chips show the real percentage, e.g. +3.5%"
 }
