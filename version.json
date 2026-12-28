@@ -1,6 +1,6 @@
 {
-  "version": 2810,
+  "version": 2811,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2810/qfam-v2810.apk",
-  "notes": "Change one stock's target and stop, in Claude's account or in one copy account; the rules keep what you set by hand; copies take stops from their own entry"
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2811/qfam-v2811.apk",
+  "notes": "Sell all in one account: each copy account's view has its own Sell button; it sells only that account's trades, with a clear answer on what was sold"
 }
