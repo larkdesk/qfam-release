@@ -1,6 +1,6 @@
 {
-  "version": 2811,
+  "version": 2812,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2811/qfam-v2811.apk",
-  "notes": "Sell all in one account: each copy account's view has its own Sell button; it sells only that account's trades, with a clear answer on what was sold"
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2812/qfam-v2812.apk",
+  "notes": "Shorting: Short button and picker, short entry and buy-back at Alpaca, per-account Shorting switch, protections (stop required, no short near earnings, 50% exposure cap), SHORT tags on cards, history and widget, Sell all names each side. Sell in one Live/Paper account: All, Winners, Losers, At target. A copy's target shows after adding cash."
 }
