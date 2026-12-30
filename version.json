@@ -1,6 +1,6 @@
 {
-  "version": 2812,
+  "version": 2813,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2812/qfam-v2812.apk",
-  "notes": "Shorting: Short button and picker, short entry and buy-back at Alpaca, per-account Shorting switch, protections (stop required, no short near earnings, 50% exposure cap), SHORT tags on cards, history and widget, Sell all names each side. Sell in one Live/Paper account: All, Winners, Losers, At target. A copy's target shows after adding cash."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2813/qfam-v2813.apk",
+  "notes": "Shorts across the app: Recent Trades All/Long/Short pills, SHORT tags on Review rows, strip cards, stock card and position sheet, correct % and colours for shorts, Close list for a short (buy back), guidance and AI text for shorts, automation rules can use short strategies (at the open), Buy dialog buttons fixed."
 }
