@@ -1,6 +1,6 @@
 {
-  "version": 2817,
+  "version": 2818,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2817/qfam-v2817.apk",
-  "notes": "Shorts: gap-up guard (refused when already up 10% today). Closing orders counts queued shorts as to short."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2818/qfam-v2818.apk",
+  "notes": "Own ideas: follow up to 20 stocks, with a warning at the limit. Empty Failed retest card explains itself."
 }
