@@ -1,6 +1,6 @@
 {
-  "version": 2814,
+  "version": 2815,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2814/qfam-v2814.apk",
-  "notes": "Automation rules: Short choice next to Buy / Sell / Both. Short picker: At close queues a short for the closing time. Shorts across the app (tags, filters, buy-back). Fixes."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2815/qfam-v2815.apk",
+  "notes": "Shorts: no double short from a double tap or queue plus tap. Review fixes."
 }
