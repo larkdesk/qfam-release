@@ -1,6 +1,6 @@
 {
-  "version": 2816,
+  "version": 2817,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2816/qfam-v2816.apk",
-  "notes": "Daily loss stop now works (longs and shorts). Buy back some shares of a short. Short rule sheet cleanup."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2817/qfam-v2817.apk",
+  "notes": "Shorts: gap-up guard (refused when already up 10% today). Closing orders counts queued shorts as to short."
 }
