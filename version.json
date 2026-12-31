@@ -1,6 +1,6 @@
 {
-  "version": 2815,
+  "version": 2816,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2815/qfam-v2815.apk",
-  "notes": "Shorts: no double short from a double tap or queue plus tap. Review fixes."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2816/qfam-v2816.apk",
+  "notes": "Daily loss stop now works (longs and shorts). Buy back some shares of a short. Short rule sheet cleanup."
 }
