@@ -1,6 +1,6 @@
 {
-  "version": 2819,
+  "version": 2820,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2819/qfam-v2819.apk",
-  "notes": "Fix for out-of-memory crash when opening Review presets: memory is given back earlier, preset counts built off the main thread."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2820/qfam-v2820.apk",
+  "notes": "Day chart keeps the last session's own account readings through weekends and holidays, so it no longer changes after the day rolls over."
 }
