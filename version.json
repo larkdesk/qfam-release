@@ -1,6 +1,6 @@
 {
-  "version": 2822,
+  "version": 2823,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2822/qfam-v2822.apk",
-  "notes": "Money in trades is one figure on the Manage card, the top card and the widget; cash left on the widget without repeats."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2823/qfam-v2823.apk",
+  "notes": "Memory: spike cache not kept when memory is tight; cache sizes in memory reports."
 }
