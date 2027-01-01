@@ -1,6 +1,6 @@
 {
-  "version": 2820,
+  "version": 2821,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2820/qfam-v2820.apk",
-  "notes": "Day chart keeps the last session's own account readings through weekends and holidays, so it no longer changes after the day rolls over."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2821/qfam-v2821.apk",
+  "notes": "Cash left and money in trades in plain words: Manage cards, Claude's top card and the widget, balance in your currency, one definition everywhere."
 }
