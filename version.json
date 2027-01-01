@@ -1,6 +1,6 @@
 {
-  "version": 2826,
+  "version": 2827,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2826/qfam-v2826.apk",
-  "notes": "Each short shows its trading days left before Claude gives up (cards, ideas chip, widget); a longer give-up period applies to stocks already open"
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2827/qfam-v2827.apk",
+  "notes": "Days left is now an amber chip beside the stock name (like the lock chip) on cards and widget; Review Paper copies show it too, counted from Claude's entry; the give-up date is in the opened card"
 }
