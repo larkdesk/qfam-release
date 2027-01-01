@@ -1,6 +1,6 @@
 {
-  "version": 2828,
+  "version": 2829,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2828/qfam-v2828.apk",
-  "notes": "Date headers of Claude's trades name which one gives up first (\u23f3 next gives up in 4d), app and widget"
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2829/qfam-v2829.apk",
+  "notes": "Date header give-up line shortened (\u23f3 first 4d)"
 }
