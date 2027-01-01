@@ -1,6 +1,6 @@
 {
-  "version": 2825,
+  "version": 2826,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2825/qfam-v2825.apk",
-  "notes": "Closed tab score card: no red 0.0% average loss or red Worst when nothing was lost"
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2826/qfam-v2826.apk",
+  "notes": "Each short shows its trading days left before Claude gives up (cards, ideas chip, widget); a longer give-up period applies to stocks already open"
 }
