@@ -1,6 +1,6 @@
 {
-  "version": 2823,
+  "version": 2824,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2823/qfam-v2823.apk",
-  "notes": "Memory: spike cache not kept when memory is tight; cache sizes in memory reports."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2824/qfam-v2824.apk",
+  "notes": "Closed tab: folded 'How trades end' (target/stop/Claude, time held) and 'More numbers' (per trade, streak, longs vs shorts\u2026); grey texts on cards and widget are lighter and readable"
 }
