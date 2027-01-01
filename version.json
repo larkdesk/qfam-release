@@ -1,6 +1,6 @@
 {
-  "version": 2824,
+  "version": 2825,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2824/qfam-v2824.apk",
-  "notes": "Closed tab: folded 'How trades end' (target/stop/Claude, time held) and 'More numbers' (per trade, streak, longs vs shorts\u2026); grey texts on cards and widget are lighter and readable"
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2825/qfam-v2825.apk",
+  "notes": "Closed tab score card: no red 0.0% average loss or red Worst when nothing was lost"
 }
