@@ -1,6 +1,6 @@
 {
-  "version": 2821,
+  "version": 2822,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2821/qfam-v2821.apk",
-  "notes": "Cash left and money in trades in plain words: Manage cards, Claude's top card and the widget, balance in your currency, one definition everywhere."
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2822/qfam-v2822.apk",
+  "notes": "Money in trades is one figure on the Manage card, the top card and the widget; cash left on the widget without repeats."
 }
