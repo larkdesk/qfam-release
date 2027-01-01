@@ -1,6 +1,6 @@
 {
-  "version": 2827,
+  "version": 2828,
   "version_name": "1.0",
-  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2827/qfam-v2827.apk",
-  "notes": "Days left is now an amber chip beside the stock name (like the lock chip) on cards and widget; Review Paper copies show it too, counted from Claude's entry; the give-up date is in the opened card"
+  "url": "https://github.com/larkdesk/qfam-release/releases/download/v2828/qfam-v2828.apk",
+  "notes": "Date headers of Claude's trades name which one gives up first (\u23f3 next gives up in 4d), app and widget"
 }
